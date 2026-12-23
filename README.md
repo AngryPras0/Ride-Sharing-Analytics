@@ -2,6 +2,8 @@
 
 Excel · SQL (SQLite) · Python · Power BI
 
+**New to data analytics? [Read the 2-minute project summary](PROJECT_SUMMARY.md)** — key findings, a dashboard preview and business recommendations in plain English.
+
 A grain-aware analysis of synthetic rides, drivers, users, payment transactions and support tickets. The project investigates how an operations team could measure service outcomes, fares and payments while handling imperfect customer identity and event quality.
 
 [Start here](START_HERE.md) · [Power BI project](dashboards/PowerBI/RideSharing.pbip) · [Final analysis report](reports/Final_Analytics_Report.pdf) · [Validation evidence](documentation/FINAL_VERIFICATION.md)
