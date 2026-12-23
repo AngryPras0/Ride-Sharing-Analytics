@@ -1,0 +1,31 @@
+city,IssueType,tickets
+Bangalore,Other,11
+Bangalore,Payment Issue,10
+Bangalore,Driver Misbehavior,7
+Bangalore,Ride Cancelled,6
+Bangalore,Overcharging,4
+Chennai,Other,13
+Chennai,Driver Misbehavior,11
+Chennai,Payment Issue,10
+Chennai,Ride Cancelled,5
+Chennai,Overcharging,3
+Delhi,Ride Cancelled,9
+Delhi,Payment Issue,9
+Delhi,Driver Misbehavior,8
+Delhi,Other,6
+Delhi,Overcharging,4
+Hyderabad,Driver Misbehavior,10
+Hyderabad,Other,8
+Hyderabad,Payment Issue,6
+Hyderabad,Ride Cancelled,4
+Hyderabad,Overcharging,4
+Mumbai,Overcharging,11
+Mumbai,Ride Cancelled,10
+Mumbai,Other,9
+Mumbai,Payment Issue,8
+Mumbai,Driver Misbehavior,7
+Pune,Other,17
+Pune,Overcharging,9
+Pune,Ride Cancelled,8
+Pune,Driver Misbehavior,7
+Pune,Payment Issue,6

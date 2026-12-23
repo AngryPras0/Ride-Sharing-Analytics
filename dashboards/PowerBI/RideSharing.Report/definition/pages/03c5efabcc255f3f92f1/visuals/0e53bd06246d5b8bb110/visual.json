@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "0e53bd06246d5b8bb110",
+  "position": {
+    "x": 36,
+    "y": 80,
+    "width": 1848,
+    "height": 54,
+    "z": 6,
+    "tabOrder": 6
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "This page makes the identity and linkage defects visible rather than hiding them. The raw data is preserved.",
+                    "textStyle": {
+                      "fontSize": "16pt",
+                      "color": "#0F4C4A"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

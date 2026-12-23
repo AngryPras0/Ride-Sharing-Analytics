@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "d7b80ff640d95821bfc1",
+  "position": {
+    "x": 36,
+    "y": 80,
+    "width": 1848,
+    "height": 54,
+    "z": 7,
+    "tabOrder": 7
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "UserID is not a verified identity. Tickets are linked using RideID; 239 of 240 ticket user IDs disagree with their linked ride user.",
+                    "textStyle": {
+                      "fontSize": "16pt",
+                      "color": "#0F4C4A"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

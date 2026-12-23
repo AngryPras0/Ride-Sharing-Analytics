@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "ca656130e8c753e4a22e",
+  "position": {
+    "x": 36,
+    "y": 705,
+    "width": 1848,
+    "height": 200,
+    "z": 6,
+    "tabOrder": 6
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Before customer retention, referral, payment lifecycle or fraud analyses: establish authoritative UserIDs, reconcile link chronology, validate event units and collect request/supply exposure. Do not join directly to duplicate Users rows.",
+                    "textStyle": {
+                      "fontSize": "23pt",
+                      "color": "#0F4C4A"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

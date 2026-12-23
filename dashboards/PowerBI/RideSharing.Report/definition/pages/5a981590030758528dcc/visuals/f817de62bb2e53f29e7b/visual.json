@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "f817de62bb2e53f29e7b",
+  "position": {
+    "x": 36,
+    "y": 80,
+    "width": 1848,
+    "height": 54,
+    "z": 7,
+    "tabOrder": 7
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Payment failure uses transaction grain. Promo ride cohorts use any successful linked promotional payment; they are non-causal and exclude unlinked/failed-only rides.",
+                    "textStyle": {
+                      "fontSize": "16pt",
+                      "color": "#0F4C4A"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

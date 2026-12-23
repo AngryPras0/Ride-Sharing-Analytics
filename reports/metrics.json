@@ -1,0 +1,17 @@
+{
+  "rows": 5200,
+  "completed": 4690,
+  "cancelled": 354,
+  "no_show": 156,
+  "completion_pct": 90.1923076923077,
+  "completed_fare": 92152074.0,
+  "completed_gross_fare_plus_tip": 92383506.85000001,
+  "avg_rating_all": 3.0087115384615384,
+  "payment_transactions": 2200,
+  "successful_payments": 2109,
+  "success_promo": 625,
+  "ticket_count": 240,
+  "resolved_tickets": 183,
+  "date_min": "2025-01-30",
+  "date_max": "2025-07-31"
+}

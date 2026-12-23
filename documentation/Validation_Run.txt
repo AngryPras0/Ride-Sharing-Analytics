@@ -1,0 +1,45 @@
+Rides 5200 rows and all columns match original after typing
+Drivers 320 rows and all columns match original after typing
+Users 1200 rows and all columns match original after typing
+Payments 2200 rows and all columns match original after typing
+SupportTickets 240 rows and all columns match original after typing
+PASS: all 5 source tables, 9 Excel cached KPIs, 4 pivot parts, 59216 cached formulas, 21 SQL outputs, corrected Q05, 5 embedded CSV snapshots.
+{
+  "Ride Count": 5200,
+  "Completed Rides": 4690,
+  "Completion Rate": 0.9019230769230769,
+  "Cancelled Rides": 354,
+  "Cancellation Rate": 0.06807692307692308,
+  "Completed Fare": 92152074.0,
+  "Total Revenue": 92383506.85000001,
+  "Average Fare": 19678.055,
+  "Average Distance": 907.2832500000001,
+  "Average Rating": 3.0087115384615384,
+  "Average Fare per km": 22.74558327017254,
+  "Average Tip": 49.4015,
+  "Average Tip Percentage": 0.02973054167619622,
+  "Long Rides": 4605,
+  "Payment Transactions": 2200,
+  "Successful Payments": 2109,
+  "Failed Payments": 91,
+  "Payment Failure Rate": 0.041363636363636366,
+  "Successful Promo Payments": 625,
+  "Support Tickets": 240,
+  "Resolved Tickets": 183,
+  "Unresolved Tickets": 57,
+  "Unresolved Rate": 0.2375,
+  "Average Resolution Days": 91.31693989071039,
+  "Mismatched Ticket Users": 239,
+  "Unique-Master Ride Count": 1677,
+  "Fare/km Flags": 429,
+  "Active Drivers Last 30 Days (Sample)": 248,
+  "Repeat IDs Sample Year": 564,
+  "Active Drivers Last 30 Days (Today; 2026-12-23)": 0,
+  "Repeat IDs Current Year (2026)": 0
+}
+Promo cohorts:
+             rides  average_fare  average_tip
+PromoGroup                                  
+NO           1162  20204.772806    50.012633
+YES           585  19157.627350    50.899470
+Power BI Desktop / MySQL execution: not available; targets are independent expected values, not DAX runtime output.

@@ -1,0 +1,25 @@
+city,PaymentMethod,completed_rides
+Bangalore,Wallet,224
+Bangalore,UPI,215
+Bangalore,Cash,213
+Bangalore,Credit Card,172
+Chennai,UPI,198
+Chennai,Credit Card,194
+Chennai,Cash,188
+Chennai,Wallet,186
+Delhi,Cash,207
+Delhi,UPI,202
+Delhi,Credit Card,183
+Delhi,Wallet,177
+Hyderabad,Credit Card,195
+Hyderabad,Wallet,189
+Hyderabad,UPI,183
+Hyderabad,Cash,173
+Mumbai,Credit Card,228
+Mumbai,UPI,201
+Mumbai,Wallet,195
+Mumbai,Cash,186
+Pune,Cash,204
+Pune,UPI,200
+Pune,Credit Card,199
+Pune,Wallet,178

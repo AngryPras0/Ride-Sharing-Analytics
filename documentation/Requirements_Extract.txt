@@ -1,0 +1,299 @@
+1. PROJECT OVERVIEW
+You are working as a Data Analyst for a ride-sharing platform operating across multiple cities. The company has collected operational data covering rides, users, drivers, payments, and support tickets. Your task is to take the available raw data through an end-to-end analytics workflow and use Excel, SQL, and Power BI to clean, transform, analyze, visualize, and interpret the data.
+This is a practical analytics project. The focus is not only on getting the correct output from individual questions, but on understanding how an analyst moves from raw data to analysis and finally to business recommendations.
+ 
+2. Business Context
+The ride-sharing platform generates a large amount of operational data through its daily activities.
+The company wants to understand its:
+·       Customer behavior
+·       Driver performance
+·       Ride performance
+·       Revenue
+·       Payment behavior
+·       Promotional campaigns
+·       Support issues
+·       City-level performance
+·       Vehicle performance
+·       Customer engagement and retention
+Different teams within the organization use this information for decision-making.
+For example:
+Operations teams want to improve driver utilization.
+Customer teams want to reduce complaints.
+Finance teams want to understand revenue and payment performance.
+Marketing teams want to evaluate promotions and referrals.
+Management wants to identify high-performing cities, drivers, and customer segments.
+You have been asked to analyze the available data and provide actionable insights.
+3. Business Concerns
+The company is interested in understanding the following broad areas:
+Customer
+·       Who are the most active users?
+·       How frequently do users take rides?
+·       Do referred users behave differently?
+·       Are there signs of declining user activity?
+·       Which users may require retention efforts?
+Drivers
+·       Which drivers are performing well?
+·       Which drivers have high ratings and ride volumes?
+·       Are some active drivers underutilized?
+·       Are there differences across cities or vehicle types?
+·       Which drivers may require recognition, training, or re-engagement?
+Rides & Revenue
+·       Which vehicle types generate higher revenue?
+·       Which cities generate more revenue?
+·       How does fare vary with distance?
+·       Which rides are unusually long or expensive?
+·       What patterns exist in ride cancellations?
+Payments
+·       Which payment methods are commonly used?
+·       Which methods experience more payment failures?
+·       Are payment issues associated with support tickets?
+Promotions & Referrals
+·       Do promotional users behave differently?
+·       Does promo usage affect fare or tipping behavior?
+·       Are referred users more active?
+·       Do referral users generate higher value?
+Customer Support
+·       What types of issues generate the most tickets?
+·       Which issues are more likely to remain unresolved or escalate?
+·       How long does ticket resolution take?
+·       Are certain cities or customer groups associated with more complaints?
+ 
+Role of the Data Analyst
+Understand the business context and define suitable analytical objectives.
+Profile, clean and validate the source data.
+Identify relationships between datasets.
+Use Excel for preparation, exploration and validation.
+Use SQL for relational and advanced analysis.
+Use Power BI for modeling, DAX, visualization and storytelling.
+Reconcile important metrics across tools.
+Convert findings into practical business recommendations.
+3. PROJECT OBJECTIVE
+The primary objective of this project is to perform a complete data analysis using:
+Excel → SQL → Power BI
+You will:
+Understand the structure and meaning of the available datasets.
+Identify data-quality issues and inconsistencies.
+Perform required data cleaning and transformation.
+Solve analytical problems using Excel.
+Generate insights from the Excel analysis.
+Solve analytical problems using SQL.
+Generate insights from SQL analysis.
+Build an analytical data model in Power BI.
+Create calculated columns, measures, KPIs, and visualizations.
+Analyze business problems using multiple analytical techniques.
+Present meaningful insights and recommendations.
+4. DATA PROVIDED
+The supplied workbook contains five core operational datasets: 5,200 ride records, 320 driver records, 1,200 user records, 2,200 payment records and 240 support-ticket records.
+ 
+Table
+Approx. Records
+Key Identifier
+Purpose / Main Fields
+Rides
+5,200
+RideID
+Ride-level activity: dates, users, drivers, locations, distance, duration, fare, tip, rating, payment method, status.
+Drivers
+320
+DriverID
+Driver profile and performance: name, join date, city, vehicle type, total rides, average rating, active status.
+Users
+1,200
+UserID
+Customer profile and engagement: name, join date, city, referral usage, total rides.
+Payments
+2,200
+PaymentID
+Payment transactions: ride reference, amount, payment date, payment method, promotion usage, payment status.
+SupportTickets
+240
+TicketID
+Customer support activity: user/ride reference, issue type, open/close dates, ticket status.
+ 
+ 
+5. Important Dataset & Project Notes
+This is a synthetic practice dataset created for learning Data Analytics concepts. It is not intended to be treated as a production-ready ride-sharing database or a perfect representation of real-world ride-sharing operations.
+·        Some values and relationships may be simplified or intentionally synthetic.
+·        Some data-quality issues or inconsistencies may be present so that learners can practice identifying and handling them.
+·        Some questions are designed primarily to practice a specific Excel, SQL, Power BI, or analytical concept.
+·        Some business scenarios may not perfectly match the fields available in the dataset.
+·        Do not modify the original dataset simply to make it look more realistic.
+·        Where a question requires an assumption, state the assumption clearly and continue the analysis.
+·        The objective is to learn the analytical process, tool usage, validation, interpretation, and communication of findings.
+ 
+6. PROJECT WORKFLOW
+The project must be completed as one connected pipeline. Excel, SQL and Power BI should not be treated as three unrelated assignments.
+Understand the business scenario and inspect all supplied datasets.
+Profile the source data and identify quality, consistency and relationship issues.
+Prepare a clean, documented analytical foundation.
+Build and validate the relational structure in SQL.
+Perform exploratory and advanced analysis in SQL.
+Create the Power BI data model and reporting layer.
+Develop KPIs, measures, visuals and interactive analysis.
+Reconcile important metrics across tools.
+Present findings, business implications and recommendations.
+7. Stage 1 — Data Understanding, Cleaning & Transformation
+Before solving the practice questions, inspect the following tables:
+·        Rides
+·        Drivers
+·        Users
+·        Payments
+·        SupportTickets
+Check for:
+·        Missing or null values.
+·        Duplicate records and duplicate identifiers.
+·        Incorrect or inconsistent data types.
+·        Date formatting issues.
+·        Numeric fields stored in an unsuitable format.
+·        Inconsistent text/category values.
+·        Unusual values and potential outliers.
+·        Relationship and matching issues between tables.
+Create the derived fields required by the questions and document important assumptions. The cleaned/transformed working data created at this stage should be reused in the later Excel, SQL, and Power BI stages.
+8. Stage 2 — Excel Problems
+Workflow instruction: Complete the required data cleaning and transformation first. Use the cleaned/transformed working data for the following Excel questions. After completing them, record useful findings because those findings will be validated or extended in later stages.
+Ride Revenue CalculationThe operations team wants to understand the actual amount generated from each ride, considering both the base fare and the tip received. Create an appropriate field in the Rides data that represents the total amount generated per ride.
+Ride Pricing EfficiencyManagement wants to compare how much customers are effectively paying for each kilometre travelled. Derive a metric that represents the fare earned per kilometre for each ride.
+Low-Rated Ride IdentificationThe customer experience team wants to identify rides that may require further investigation. Classify each ride based on its customer rating and clearly identify rides where the rating indicates poor customer experience.
+Revenue by Payment ChannelThe finance team wants to compare the revenue generated through different payment methods. Prepare an analysis that shows the total fare generated for each payment method.
+Rating Data Quality CheckBefore using customer ratings for performance analysis, verify whether the rating field contains valid numeric values throughout the dataset. Identify whether any records require further data-quality investigation.
+Connecting Ride and Driver InformationThe Rides table contains DriverID, while the driver information is maintained separately. Enrich the Rides data with the corresponding driver name so that ride-level analysis can be performed using meaningful driver information.
+Customer Master Data QualityThe analytics team suspects that some users may have been entered more than once in the customer master data. Perform a data-quality check to identify UserIDs that occur multiple times.
+Successful Promotional TransactionsThe marketing team wants to understand how frequently promotional offers are being used in transactions that were actually completed successfully. Determine the number of successful payment transactions associated with promotional usage.
+Customer Name StandardizationThe customer database currently stores the complete customer name in a single field. Prepare the customer data so that first name and last name are available separately, enabling more flexible reporting and personalization.
+Customer Identifier CreationThe business wants a compact identifier that can be used to recognize customers in internal reports without displaying their complete names. Create a unique customer tag using an appropriate combination of the customer's name and UserID. (Hint : Name = "Rahul Mehta" and UserID = U1284, the result should be: RAH1284)
+Customer Communication IdentifierThe marketing team needs a standardized email identifier for customers for analysis and testing purposes. Create a dummy email address for each customer using their separated name fields and the organization's designated domain. (Hint : Name of the user and ‘@riderapp.com’ eg. amitsharma@riderapp.com)
+Time-Based Ride AnalysisManagement wants to compare ride activity across calendar months. Create a field that extracts the month name from the ride date so that monthly trends can be analyzed.
+Ride Recency AnalysisThe operations team wants to identify how recently rides occurred. Create a metric that calculates the number of days elapsed between each ride date and the current date.
+Customer Tenure AnalysisThe customer success team wants to understand how long customers have been associated with the platform. Derive a metric that represents the number of days since each customer's joining date.
+Vehicle Revenue ComparisonManagement wants to evaluate whether certain vehicle categories contribute more revenue than others. Create a PivotTable that compares total fare across vehicle types and identify the categories generating the highest fare.
+City–Vehicle Tip AnalysisThe driver management team wants to understand how tipping behavior varies across locations and vehicle categories. Build a two-level analysis showing average tip by city and vehicle type.
+Driver Ride ActivityThe driver operations team wants to compare driver activity levels. Create an analysis showing the number of rides completed by each driver and use it to identify differences in ride volume.
+Customer Rating DistributionThe customer experience team wants to understand the overall distribution of ride ratings rather than looking at individual values. Group the ratings into meaningful ranges and present the number of rides falling within each rating range. (Hint : Group Ratings into buckets (1–2, 2–3, etc.))
+Promotional Revenue ComparisonThe marketing team wants to evaluate whether transactions involving promotions contribute differently to revenue compared with transactions without promotions. Analyze the total payment amount for promotional versus non-promotional transactions.
+Customer Experience Exception IdentificationThe customer experience team needs a quick way to locate rides that may require attention because of poor ratings. Apply an appropriate conditional formatting rule to make such rides immediately visible.
+Fare Distribution MonitoringThe operations team wants to quickly identify rides with unusually low or high fares when reviewing the dataset. Apply a color-scale visualization to the fare field so that differences in fare values can be identified visually.
+Ride Duration Pattern IdentificationManagement wants a quick visual indicator of how ride durations vary across records. Apply an appropriate conditional-formatting icon set to help identify relatively shorter and longer rides.
+Duplicate Customer Record InvestigationAs part of a customer-data audit, identify records where the same UserID appears more than once. Use conditional formatting to make these potential duplicate records easy to investigate.
+High-Tipping Ride IdentificationThe company wants to identify rides where the tip represents a disproportionately large share of the fare. Calculate the tip-to-fare percentage and visually highlight rides where the tip exceeds the defined threshold. (Hint : “Use a formula to determine which cells to format” this formula should be used Tip/Fare > 20%)
+9. Excel Insight Checkpoint
+After solving the Excel problems, pause and document the important patterns you found. These do not need to be final business conclusions yet. They are your first analytical findings and should be carried forward into SQL where applicable.
+·        Record at least 5 useful observations.
+·        Where possible, support each observation with a number, percentage, or comparison.
+·        Identify any data-quality issue that may affect later analysis.
+·        Note which findings you want to validate or investigate further in SQL.
+10. Stage 3 — SQL Problems
+Workflow instruction: Before beginning SQL, complete the Excel cleaning/transformation stage. Use the same cleaned/transformed working data as the source for SQL. 
+1. Find all users who joined in 2024 and used a referral.
+2. List all rides over 30 km that were paid by Wallet and completed successfully.
+3. Get the count of rides per driver.
+4. Which drivers have not completed any rides in the last 60 days?
+5. Find all support tickets with status ≠ 'Resolved', showing user name, ride date, and issue type.
+6. Get average fare per vehicle type.
+7. How many rides were completed for each payment method per city?
+8. Get average distance and duration per driver.
+9. Which drivers have the highest tip-to-fare ratio on average?
+10. Show total number of support tickets per issue type per city.
+11. Rank drivers within each city by total rides completed.
+12. Calculate cumulative revenue per user ordered by RideDate.
+13. Find the last ride date for each user.
+14. For each ride, show the average fare given by that user (up to that point).
+15. Find users who have submitted support tickets but never tipped on any ride.
+16. Use a CTE to find drivers whose monthly average rating is increasing for the past 3 months.
+17. Using a subquery, return the top 3 cities by total revenue.
+18. For each driver, find how many rides they completed in the same city as their home city (e.g., if Driver is from Delhi and took 3 rides starting from Delhi, then show count = 3).
+19. Identify the most commonly used vehicle type among drivers with more than 1000 rides.
+20. Which users have taken more than 5 rides but have no payments marked as 'Success'?
+21. Find drivers with the highest average fare per minute (Fare / Duration) for rides over 10km.
+11. SQL Insight Checkpoint
+Compare your SQL findings with the Excel findings wherever the same concept appears. If the results differ, investigate whether the difference is caused by data preparation, joins, filters, aggregation logic, or an assumption.
+·        Record at least 5 SQL-based observations.
+12. Stage 4 — Power BI Problems
+Workflow instruction: Use the  cleaned/transformed working data prepared earlier. Use Power Query for the required preparation, create the model, and then use DAX and visuals to analyze the same business concepts. Where appropriate, use the Excel and SQL findings as validation points rather than treating the Power BI work as an unrelated dashboard exercise.
+Loading Data from MySQL Workbench → Power BI Desktop
+Document File for Setup : MySQL Workbench → Power BI Desktop Connection Setup
+ 
+1. Create relationships between: Rides, Users, Drivers, Payments, and SupportTickets. Handle cases where multiple payments exist per ride or a user raises multiple tickets for the same ride.
+2. The Excel file contains all tables on separate sheets. Load them using Power Query, maintain clean column types, and resolve null values and formatting inconsistencies (e.g., inconsistent date formats).
+3. Create a proper data model: 
+Rides: Fact table; 
+Users, Drivers: Dimension tables; 
+Payments, SupportTickets: Semi-fact tables. 
+Justify your model structure.
+4. Ride-Level Fare EfficiencyUsing the Rides table, create a new field that measures how much fare is generated for every kilometre travelled. Use this field to support further ride-level analysis.
+5. Ride Value ClassificationThe business wants to categorize rides based on their fare value. Classify each ride into High Value, Medium, or Low Value using the following fare ranges:
+High Value: Fare > ₹500
+Medium Value: Fare ₹200–₹500
+Low Value: Fare < ₹200
+6. Long-Duration Ride IdentificationThe operations team wants to identify rides that take considerably longer than a standard trip. Create a field that flags rides with a duration greater than 60 minutes.
+7. Tipping BehaviourManagement wants to understand how tips compare with the fare charged for rides. Create a measure that can be used to evaluate the average tip percentage across different cities, vehicle types, and other report filters.
+8. Ride Completion PerformanceThe operations team wants to monitor how effectively rides are being completed. Create a measure that calculates the percentage of rides that have a Completed status out of all recorded rides.
+9. Payment Success MonitoringThe finance team wants to track payment reliability. Using the Payments table, create a measure that shows the percentage of payment transactions that failed out of all payment transactions.
+10. Driver Revenue PerformanceThe driver management team wants to compare the revenue generated by individual drivers. Create a measure that calculates the total fare plus tip generated from completed rides for each driver.
+11. Interactive Performance AnalysisCreate an interactive Power BI analysis that allows stakeholders to filter the report by City, Vehicle Type, and Payment Method. When these selections change, the report should display the corresponding Average Fare, Completion Rate, and Total Revenue.
+12. Active Driver MonitoringManagement wants to know how many drivers are currently contributing to platform activity. Create a KPI showing the number of active drivers who completed at least one ride during the last 30 days.
+13. Ride Route AnalysisThe operations team wants to understand the movement of rides between locations. Create a visual that shows the number of rides for each combination of Start Location and End Location, making frequently used and less-used routes easy to identify.
+14. Support Issue AnalysisThe customer support team wants to understand which types of issues generate the most complaints. Create a visual showing complaint volume by Issue Type and enable users to investigate the associated rides and customers for a selected issue type.
+15. Driver Performance RankingManagement wants to identify the strongest-performing drivers based on customer ratings. Create a view of the top 5 drivers by average rating, along with their total rides, city, and vehicle type for comparison.
+16. Vehicle-Type Revenue EfficiencyThe business wants to determine which vehicle category generates the greatest fare relative to the distance travelled. Compare vehicle types using average fare per kilometre and identify the highest-performing category.
+17. Demand Pattern AnalysisThe operations team wants to identify when ride demand is relatively low. Create a time-based analysis of ride activity and use it to identify low-demand periods that may require operational attention.
+18. City Cancellation AnalysisManagement wants to identify locations where cancellations are a significant concern. Compare cities based on their ride cancellation rates and highlight the cities with the highest rates.
+19. Repeat Customer IdentificationThe customer retention team wants to understand the size of the platform's repeat-user base. Identify users who have completed at least 5 rides during the current year and present their distribution in a useful visual.
+20. Fare and Distance RelationshipManagement wants to understand how fare changes with ride distance and identify rides that behave differently from the general pattern. Create a Distance vs Fare scatter plot, provide RideID, DriverName, and City as additional context, and make potential outlier rides easy to identify.
+21. Support Resolution PerformanceThe customer support team wants to compare how quickly different types of issues are resolved. Calculate and visualize the average ticket resolution time by Issue Type.
+22. Promotional Impact AnalysisThe marketing team wants to evaluate whether promotional usage is associated with differences in customer spending and tipping behaviour. Compare rides/payments where PromoApplied is YES versus NO using relevant fare and tip metrics and present the findings visually.
+13. Power BI Insight Checkpoint
+Use the dashboard to validate and communicate findings already identified in Excel and SQL. Where Power BI reveals a different pattern, investigate the reason. Your dashboard should not only display charts; it should help a stakeholder answer business questions.
+·        Validate selected Excel/SQL findings using Power BI.
+·        Use slicers and interactions to investigate patterns by city, vehicle type, and payment method.
+·        Highlight meaningful outliers and trends.
+·        Keep visuals focused on questions and decisions rather than decoration.
+14. Stage 5 — Business Questions
+Workflow instruction: For each business question, follow the tool approach specified in the original project. Start from the cleaned/transformed data, use Excel where indicated, use SQL where indicated, and use Power BI where indicated. The objective is to connect the outputs: Excel helps prepare/explore, SQL helps validate/extend, and Power BI helps visualize and communicate. Do not simply answer the question in one tool when the question provides a multi-tool approach.
+1. Based on driver ratings, cancellation rate, and ride volume — identify the top-performing 5% drivers. What patterns do you see in their behavior or demographics (e.g., city, vehicle type)? How should the company retain them?
+2. Which city pairs (start → end) show unusually high average ride duration for short distances? Suggest possible operational reasons (traffic, driver behavior) and how to address them.
+3. Analyze the impact of promo code usage on ride frequency and tip amount. Are promo users more loyal or higher tipping? Should promos be expanded or scaled down?
+4. Among drivers who joined in the last 3 months, who are outperforming the average driver in terms of rides/day and rating? What might explain their early success?
+5. Identify users whose ride frequency has dropped significantly over the last 3 months. What common traits or experiences (e.g., complaints, ratings) do they share?
+6. Which payment methods have the highest failure rate or refund-related support tickets? Should the company reconsider its payment gateway partnerships?
+7. Are there any users or drivers with an unusually high volume of cancelled rides or repeated use of promos? Could this indicate fraudulent behavior?
+8. Identify time slots and cities where demand consistently exceeds driver availability. What interventions (driver incentives, pricing) would you recommend?
+9. Which cities show high revenue per user and low ticket complaints? Based on trends, where should the platform increase marketing or driver acquisition efforts?
+10. What % of users take more than 5 rides a month? How do they differ in terms of city, payment method, referral status, or support usage?
+11. Compare average revenue per km and user rating by vehicle type. Which types are most profitable and satisfying, and should be prioritized?
+12. What types of issues are most likely to escalate or remain unresolved? Which user segments (frequent, high fare, first-time) raise the most escalated tickets?
+13. Are there drivers whose rides consistently take longer than average for the same distance? What could this suggest about their driving patterns or traffic conditions?
+14. Are there active drivers (IsActive = TRUE) with fewer than 10 rides in the last month? What actions should the company take — training, removal, reactivation?
+15. Are users who joined via referral more active, loyal, or higher revenue-generating than non-referral users? Should referral bonuses be increased?
+15. Business Insight Expectations
+A strong Data Analyst submission should not stop at calculations or charts. For each major business problem, explain the result in business language.
+·        Observation — What did you find?
+·        Evidence — Which numbers, percentages, comparisons, or trends support the finding?
+·        Possible Explanation — What could be causing the pattern?
+·        Business Impact — Why does it matter?
+·        Recommendation — What action could the company consider?
+·        Limitation / Assumption — What cannot be concluded confidently from the available data?
+Important: Do not treat the sample conclusions contained in the original workbook as the only correct outcome. Perform your own analysis using the project data and explain your evidence.
+16. Final Deliverable
+Submit one consolidated project showing the complete analytical journey.
+·        Cleaned/transformed working dataset or clearly documented transformation steps.
+·        Excel workbook containing completed Excel problems and relevant analysis.
+·        At least 5 meaningful Excel findings.
+·        SQL file/document containing completed SQL problems and relevant outputs.
+·        At least 5 SQL findings, including validation/extension of Excel findings where applicable.
+·        Power BI report containing the required model, transformations, DAX, visuals, slicers, and dashboard analysis.
+·        Business problem analysis showing the connection between Excel, SQL, and Power BI wherever specified.
+·        A final executive summary with the top 5 findings and top 3 recommendations.
+·        A short assumptions and limitations section.
+17. STUDENT GUIDELINES
+There is no single correct dashboard design; justify your design through the business objective.
+Do not create visuals simply because a column exists.
+Do not blindly join all tables together; understand the grain first.
+Define every important KPI and its calculation logic.
+Do not report a pattern without explaining why it matters.
+Use Excel as a preparation, validation and exploratory layer.
+Use SQL for relational and advanced analysis.
+Use Power BI for reusable reporting and business storytelling.
+If the data cannot support a conclusion, clearly state the limitation.
+Additional analytical techniques may be used when they are explained and justified.
+18. FINAL PROJECT OUTCOME
+The completed project should demonstrate an end-to-end analytics workflow that moves from raw operational data to evidence-based business decisions. The objective is not simply to submit formulas, SQL queries and charts. Students should demonstrate the ability to understand a business problem, prepare data, choose analytical methods, validate results, communicate insights and recommend practical actions.

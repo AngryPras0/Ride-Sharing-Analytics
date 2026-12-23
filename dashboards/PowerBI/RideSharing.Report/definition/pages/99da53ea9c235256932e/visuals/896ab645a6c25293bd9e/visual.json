@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "896ab645a6c25293bd9e",
+  "position": {
+    "x": 36,
+    "y": 80,
+    "width": 1848,
+    "height": 54,
+    "z": 9,
+    "tabOrder": 9
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Ride dates contain no time of day or true requests/supply. January is partial; current-date KPIs differ from historical sample KPIs.",
+                    "textStyle": {
+                      "fontSize": "16pt",
+                      "color": "#0F4C4A"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

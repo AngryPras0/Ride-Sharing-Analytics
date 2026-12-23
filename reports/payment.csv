@@ -1,0 +1,17 @@
+,PaymentMethod,Status,PromoApplied,transactions,amount
+0,Cash,Failed,NO,18,12383.39
+1,Cash,Failed,YES,7,4496.4400000000005
+2,Cash,Success,NO,365,210765.0
+3,Cash,Success,YES,156,89185.2
+4,Credit Card,Failed,NO,12,7868.49
+5,Credit Card,Failed,YES,6,4062.01
+6,Credit Card,Success,NO,364,207364.33
+7,Credit Card,Success,YES,165,95090.81999999999
+8,UPI,Failed,NO,17,9102.17
+9,UPI,Failed,YES,4,2648.52
+10,UPI,Success,NO,376,213789.13999999998
+11,UPI,Success,YES,143,77989.79
+12,Wallet,Failed,NO,25,14521.54
+13,Wallet,Failed,YES,2,243.82
+14,Wallet,Success,NO,379,218245.23
+15,Wallet,Success,YES,161,94829.08

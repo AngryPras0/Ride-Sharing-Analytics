@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "RideSharing"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b275926a-8eb2-424f-8e64-e027a088a9ba"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "check": "PASS \u2014 static Desktop-saved PBIP source audit",
+  "tables": 7,
+  "relationships": 6,
+  "measures": 36,
+  "calculated_columns": 12,
+  "pages": [
+    {
+      "page": "Executive overview",
+      "visuals": 10
+    },
+    {
+      "page": "Ride operations",
+      "visuals": 9
+    },
+    {
+      "page": "Demand and drivers",
+      "visuals": 9
+    },
+    {
+      "page": "Driver revenue and activity",
+      "visuals": 8
+    },
+    {
+      "page": "Payments and promotions",
+      "visuals": 7
+    },
+    {
+      "page": "Customer and support",
+      "visuals": 7
+    },
+    {
+      "page": "Fare and distance",
+      "visuals": 6
+    },
+    {
+      "page": "Data quality",
+      "visuals": 6
+    }
+  ],
+  "visuals": 62,
+  "field_references_checked": 144,
+  "all_visuals_within_canvas": true,
+  "no_visual_overlaps": true,
+  "embedded_csv_sha256": {
+    "Rides": "24dc07e3407498e5cdbd9ecad18fc3c8741b3229279ab00454f49003a4c7531a",
+    "Drivers": "de546b97b7389cb2c51539b93e1510d175c9aca446d63703948bf59c5a5e9aa9",
+    "Users": "3bec6f93afbcceffb411855f4efd71c3160f1fef064cab921733b76228dd3624",
+    "Payments": "f51d7bbdb6e79c9d171ad18726ca67b1b00e50425fa5eac55016efd7b5833e73",
+    "SupportTickets": "8bad108721f8274f0145fe236628c96577f6e2010575810853789e0672933267"
+  },
+  "model_sha256": "9cc12cee1dee0d0e29658f67a4eb272e781b1249e6d95fb129c81a33905aca03",
+  "limitations": "No independent Power BI Desktop rendering or DAX execution in this environment. Compare live values with powerbi_validation_targets.csv."
+}

@@ -1,0 +1,173 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "dbea6bd0dfa65fb69516",
+  "position": {
+    "x": 36,
+    "y": 655,
+    "width": 1848,
+    "height": 370,
+    "z": 7,
+    "tabOrder": 7
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SupportTickets"
+                    }
+                  },
+                  "Property": "TicketID"
+                }
+              },
+              "queryRef": "SupportTickets.TicketID",
+              "nativeQueryRef": "TicketID",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SupportTickets"
+                    }
+                  },
+                  "Property": "IssueType"
+                }
+              },
+              "queryRef": "SupportTickets.IssueType",
+              "nativeQueryRef": "IssueType",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SupportTickets"
+                    }
+                  },
+                  "Property": "Status"
+                }
+              },
+              "queryRef": "SupportTickets.Status",
+              "nativeQueryRef": "Status",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SupportTickets"
+                    }
+                  },
+                  "Property": "UserID"
+                }
+              },
+              "queryRef": "SupportTickets.UserID",
+              "nativeQueryRef": "UserID",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SupportTickets"
+                    }
+                  },
+                  "Property": "RideID"
+                }
+              },
+              "queryRef": "SupportTickets.RideID",
+              "nativeQueryRef": "RideID",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SupportTickets"
+                    }
+                  },
+                  "Property": "Linked Ride User"
+                }
+              },
+              "queryRef": "SupportTickets.Linked Ride User",
+              "nativeQueryRef": "Linked Ride User",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SupportTickets"
+                    }
+                  },
+                  "Property": "Ticket User Check"
+                }
+              },
+              "queryRef": "SupportTickets.Ticket User Check",
+              "nativeQueryRef": "Ticket User Check",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SupportTickets"
+                    }
+                  },
+                  "Property": "Resolution Days"
+                }
+              },
+              "queryRef": "SupportTickets.Resolution Days",
+              "nativeQueryRef": "Resolution Days",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Select an issue above to inspect associated rides and IDs'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

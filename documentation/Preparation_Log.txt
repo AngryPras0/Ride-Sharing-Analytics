@@ -1,0 +1,67 @@
+
+### Rides (5200, 13) duplicate rows: 0
+RideID null 0 unique 5200 top {'R1000': 1, 'R1001': 1, 'R1002': 1, 'R1003': 1, 'R1004': 1}
+RideDate null 0 unique 183 top {'45715.0': 42, '45818.0': 41, '45745.0': 40, '45812.0': 40, '45697.0': 39}
+numeric count/min/max 5200 45687.0 45869.0
+UserID null 0 unique 799 top {'U1463': 14, 'U1270': 13, 'U1228': 13, 'U1782': 13, 'U1559': 13}
+DriverID null 0 unique 320 top {'D312': 31, 'D307': 27, 'D603': 27, 'D471': 27, 'D448': 26}
+Start_Location null 0 unique 6 top {'Mumbai': 894, 'Bangalore': 894, 'Pune': 878, 'Delhi': 860, 'Chennai': 842}
+End_Location null 0 unique 6 top {'Hyderabad': 921, 'Mumbai': 875, 'Chennai': 864, 'Pune': 862, 'Delhi': 848}
+Distance_km null 0 unique 3636 top {'19.3': 8, '9.3': 8, '13.9': 8, '5.8': 8, '3.5': 8}
+numeric count/min/max 5200 2.5 2266.0
+Duration_min null 0 unique 1859 top {'61.0': 23, '56.0': 21, '51.0': 19, '41.0': 18, '55.0': 17}
+numeric count/min/max 5200 11.0 2883.0
+Fare null 0 unique 4386 top {'50000.0': 17, '463.0': 6, '424.0': 6, '348.0': 6, '488.0': 6}
+numeric count/min/max 5200 111.0 50000.0
+Tip null 0 unique 4052 top {'96.32': 5, '63.59': 5, '18.18': 5, '69.51': 5, '62.45': 4}
+numeric count/min/max 5200 0.01 99.99
+Rating null 0 unique 41 top {'4.8': 158, '2.2': 155, '3.6': 148, '3.0': 148, '2.5': 145}
+numeric count/min/max 5200 1.0 5.0
+PaymentMethod null 0 unique 4 top {'UPI': 1320, 'Credit Card': 1306, 'Cash': 1289, 'Wallet': 1285}
+Status null 0 unique 3 top {'Completed': 4690, 'Cancelled': 354, 'No-show': 156}
+
+### Drivers (999, 8) duplicate rows: 678
+DriverID null 679 unique 320 top {'D300': 1, 'D301': 1, 'D302': 1, 'D303': 1, 'D304': 1}
+Name null 679 unique 223 top {'Karan Mishra': 5, 'Rajesh Singh': 4, 'Rajesh Chopra': 4, 'Karan Joshi': 4, 'Vikram Kapoor': 3}
+JoinDate null 679 unique 282 top {'44792.0': 3, '45368.0': 2, '45511.0': 2, '45371.0': 2, '45013.0': 2}
+numeric count/min/max 320 44785.0 45862.0
+City null 679 unique 6 top {'Pune': 62, 'Chennai': 55, 'Hyderabad': 55, 'Delhi': 53, 'Mumbai': 49}
+VehicleType null 679 unique 5 top {'Hatchback': 67, 'SUV': 66, 'Sedan': 63, 'Bike': 62, 'Auto': 62}
+TotalRides null 679 unique 312 top {'4092.0': 3, '3842.0': 2, '833.0': 2, '1931.0': 2, '4063.0': 2}
+numeric count/min/max 320 61.0 4992.0
+AvgRating null 679 unique 139 top {'3.67': 7, '4.29': 6, '4.6': 6, '3.8': 6, '3.52': 6}
+numeric count/min/max 320 3.5 4.99
+IsActive null 679 unique 2 top {'1': 272, '0': 48}
+numeric count/min/max 320 0.0 1.0
+
+### Users (2277, 6) duplicate rows: 1076
+UserID null 1077 unique 602 top {'U1098': 8, 'U1252': 6, 'U1510': 6, 'U1612': 6, 'U1797': 6}
+Name null 1077 unique 382 top {'Ritika Mishra': 9, 'Suresh Patel': 8, 'Ravi Chopra': 8, 'Manish Bansal': 8, 'Anjali Singh': 8}
+JoinDate null 1077 unique 595 top {'45513.0': 8, '45615.0': 7, '45317.0': 7, '45195.0': 6, '45540.0': 6}
+numeric count/min/max 1200 45139.0 45868.0
+City null 1077 unique 6 top {'Mumbai': 212, 'Chennai': 207, 'Bangalore': 202, 'Hyderabad': 193, 'Delhi': 193}
+ReferralUsed null 1077 unique 2 top {'YES': 717, 'NO': 483}
+TotalRides null 1077 unique 119 top {'59.0': 19, '62.0': 18, '96.0': 16, '6.0': 16, '67.0': 16}
+numeric count/min/max 1200 1.0 119.0
+
+### Payments (2200, 7) duplicate rows: 0
+PaymentID null 0 unique 2200 top {'P9000': 1, 'P9001': 1, 'P9002': 1, 'P9003': 1, 'P9004': 1}
+RideID null 0 unique 1808 top {'R3368': 4, 'R2654': 4, 'R3000': 4, 'R1658': 4, 'R4984': 4}
+Amount null 0 unique 2175 top {'75.77': 3, '1082.42': 2, '781.97': 2, '256.26': 2, '887.85': 2}
+numeric count/min/max 2200 50.8 1099.76
+PaymentDate null 0 unique 183 top {'45703.0': 21, '45804.0': 21, '45722.0': 20, '45711.0': 20, '45846.0': 20}
+numeric count/min/max 2200 45687.0 45869.0
+PaymentMethod null 0 unique 4 top {'Wallet': 567, 'Credit Card': 547, 'Cash': 546, 'UPI': 540}
+PromoApplied null 0 unique 2 top {'NO': 1556, 'YES': 644}
+Status null 0 unique 2 top {'Success': 2109, 'Failed': 91}
+
+### SupportTickets (999, 7) duplicate rows: 758
+TicketID null 759 unique 240 top {'T4000': 1, 'T4001': 1, 'T4002': 1, 'T4003': 1, 'T4004': 1}
+UserID null 759 unique 212 top {'U1221': 3, 'U1474': 3, 'U1533': 3, 'U1362': 2, 'U1733': 2}
+RideID null 759 unique 237 top {'R3089': 2, 'R4348': 2, 'R3622': 2, 'R3907': 1, 'R6029': 1}
+IssueType null 759 unique 5 top {'Other': 64, 'Driver Misbehavior': 50, 'Payment Issue': 49, 'Ride Cancelled': 42, 'Overcharging': 35}
+OpenDate null 759 unique 139 top {'45696.0': 5, '45740.0': 4, '45853.0': 4, '45749.0': 4, '45782.0': 4}
+numeric count/min/max 240 45687.0 45866.0
+CloseDate null 759 unique 3 top {'45867.0': 92, '45868.0': 80, '45869.0': 68}
+numeric count/min/max 240 45867.0 45869.0
+Status null 759 unique 3 top {'Resolved': 183, 'Pending': 42, 'Escalated': 15}

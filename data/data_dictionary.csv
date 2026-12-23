@@ -1,0 +1,59 @@
+table,column,logical_type,description,business_significance
+Drivers,DriverID,text,Recorded driver identifier,Links rides to driver attributes
+Drivers,Name,text,Recorded person name,Descriptive attribute; not a key
+Drivers,JoinDate,date,Recorded joining date in ISO format,Cohort context; do not infer tenure without validation
+Drivers,City,text,Recorded person city,Geographic segmentation
+Drivers,VehicleType,text,Recorded driver vehicle category,Fleet segmentation
+Drivers,TotalRides,integer,Stored total ride count for person,Source aggregate; not necessarily equal to observed ride count
+Drivers,AvgRating,number,Stored average driver rating,Driver quality context; distinct from ride rating average
+Drivers,IsActive,integer,Recorded driver active flag,Fleet status segmentation
+Payments,PaymentID,text,Recorded payment identifier,Transaction grain
+Payments,RideID,text,Recorded ride identifier,Ride grain and link to payments and tickets
+Payments,Amount,number,Recorded transaction amount,Payment value; do not equate automatically to ride fare
+Payments,PaymentDate,date,Recorded payment date in ISO format,Transaction timing; chronology defects remain
+Payments,PaymentMethod,text,Recorded payment method,Payment mix; ride and transaction records have distinct grains
+Payments,PromoApplied,text,Recorded promotional flag,"Promo usage, not incremental impact"
+Payments,Status,text,Recorded status for the table grain,"Completion, transaction or ticket outcome depending on table"
+RideFeatures,RideID,text,Recorded ride identifier,Ride grain and link to payments and tickets
+RideFeatures,RideDate,date,Recorded ride date in ISO format,Time attribution; no time of day
+RideFeatures,UserID,text,Recorded customer identifier,Join key is not unique in Users; avoid fanout
+RideFeatures,DriverID,text,Recorded driver identifier,Links rides to driver attributes
+RideFeatures,Start_Location,text,Recorded pickup city,Pickup city segmentation
+RideFeatures,End_Location,text,Recorded destination city,Route segmentation
+RideFeatures,Distance_km,number,Recorded distance in kilometres,Trip size; extreme values retained
+RideFeatures,Duration_min,number,Recorded duration in minutes,Trip duration; extreme values retained
+RideFeatures,Fare,number,Recorded base fare excluding tip,"Gross recorded fare, not profit or cash collected"
+RideFeatures,Tip,number,Recorded tip amount,Additional recorded amount
+RideFeatures,Rating,number,Recorded ride rating,"Experience proxy, not causal"
+RideFeatures,PaymentMethod,text,Recorded payment method,Payment mix; ride and transaction records have distinct grains
+RideFeatures,Status,text,Recorded status for the table grain,"Completion, transaction or ticket outcome depending on table"
+RideFeatures,RideMonth,text,Derived YYYY-MM from RideDate,Monthly grouping
+RideFeatures,Weekday,text,Derived day of week from RideDate,Weekday segmentation
+RideFeatures,FarePerKm,number,Derived Fare divided by Distance_km,Trip-level unit fare; sensitive to trip mix
+RideFeatures,FarePerMinute,number,Derived Fare divided by Duration_min,Trip-level unit fare; sensitive to trip mix
+Rides,RideID,text,Recorded ride identifier,Ride grain and link to payments and tickets
+Rides,RideDate,date,Recorded ride date in ISO format,Time attribution; no time of day
+Rides,UserID,text,Recorded customer identifier,Join key is not unique in Users; avoid fanout
+Rides,DriverID,text,Recorded driver identifier,Links rides to driver attributes
+Rides,Start_Location,text,Recorded pickup city,Pickup city segmentation
+Rides,End_Location,text,Recorded destination city,Route segmentation
+Rides,Distance_km,number,Recorded distance in kilometres,Trip size; extreme values retained
+Rides,Duration_min,number,Recorded duration in minutes,Trip duration; extreme values retained
+Rides,Fare,number,Recorded base fare excluding tip,"Gross recorded fare, not profit or cash collected"
+Rides,Tip,number,Recorded tip amount,Additional recorded amount
+Rides,Rating,number,Recorded ride rating,"Experience proxy, not causal"
+Rides,PaymentMethod,text,Recorded payment method,Payment mix; ride and transaction records have distinct grains
+Rides,Status,text,Recorded status for the table grain,"Completion, transaction or ticket outcome depending on table"
+SupportTickets,TicketID,text,Recorded support ticket identifier,Ticket grain
+SupportTickets,UserID,text,Recorded customer identifier,Join key is not unique in Users; avoid fanout
+SupportTickets,RideID,text,Recorded ride identifier,Ride grain and link to payments and tickets
+SupportTickets,IssueType,text,Recorded support issue category,Support demand segmentation
+SupportTickets,OpenDate,date,Recorded ticket open date in ISO format,Ticket timing
+SupportTickets,CloseDate,date,Recorded ticket close date in ISO format,Ticket timing; validate against status
+SupportTickets,Status,text,Recorded status for the table grain,"Completion, transaction or ticket outcome depending on table"
+Users,UserID,text,Recorded customer identifier,Join key is not unique in Users; avoid fanout
+Users,Name,text,Recorded person name,Descriptive attribute; not a key
+Users,JoinDate,date,Recorded joining date in ISO format,Cohort context; do not infer tenure without validation
+Users,City,text,Recorded person city,Geographic segmentation
+Users,ReferralUsed,text,Recorded referral flag,Customer acquisition segmentation; not causal
+Users,TotalRides,integer,Stored total ride count for person,Source aggregate; not necessarily equal to observed ride count

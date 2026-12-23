@@ -1,0 +1,27 @@
+// Paste into DAX Query view after refreshing RideSharing.pbip.
+// Compare with reports/powerbi_validation_targets.csv.
+EVALUATE
+ROW(
+    "Rides", [Ride Count],
+    "Completed", [Completed Rides],
+    "Completion rate", [Completion Rate],
+    "Completed base fare", [Completed Fare],
+    "Completed fare plus tip", [Total Revenue],
+    "Average fare", [Average Fare],
+    "Mean fare per km", [Average Fare per km],
+    "Mean tip percentage", [Average Tip Percentage],
+    "Payment transactions", [Payment Transactions],
+    "Failed payments", [Failed Payments],
+    "Successful promo payments", [Successful Promo Payments],
+    "Ticket count", [Support Tickets],
+    "Unresolved tickets", [Unresolved Tickets],
+    "Average resolution days", [Average Resolution Days],
+    "Active sample drivers", [Active Drivers Last 30 Days (Sample)],
+    "Repeat sample IDs", [Repeat IDs Sample Year]
+)
+
+EVALUATE
+CALCULATETABLE(
+    ROW("Rides", [Ride Count], "Completed", [Completed Rides], "Completed fare", [Completed Fare]),
+    Rides[Start_Location] = "Delhi"
+)

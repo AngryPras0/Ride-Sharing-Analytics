@@ -1,0 +1,58 @@
+TicketID,UserID,UserName,RideDate,IssueType,RideUserCheck
+T4002,U1413,Ravi Bansal,2025-06-10,Overcharging,mismatch
+T4003,U1007,[ambiguous],2025-04-14,Other,mismatch
+T4007,U1326,Kavita Bansal,2025-06-14,Overcharging,mismatch
+T4012,U1078,[unmatched],2025-04-12,Overcharging,mismatch
+T4013,U1548,[unmatched],2025-07-14,Payment Issue,mismatch
+T4016,U1094,[ambiguous],2025-04-20,Payment Issue,mismatch
+T4018,U1452,[ambiguous],2025-06-10,Other,mismatch
+T4020,U1633,[ambiguous],2025-02-21,Other,mismatch
+T4032,U1549,[ambiguous],2025-02-16,Payment Issue,mismatch
+T4043,U1134,[ambiguous],2025-03-18,Overcharging,mismatch
+T4047,U1474,[ambiguous],2025-07-05,Ride Cancelled,mismatch
+T4050,U1074,[ambiguous],2025-02-26,Payment Issue,mismatch
+T4053,U1610,Kavita Verma,2025-03-07,Other,mismatch
+T4057,U1136,[ambiguous],2025-04-03,Ride Cancelled,mismatch
+T4059,U1211,Pooja Chopra,2025-07-27,Ride Cancelled,mismatch
+T4065,U1484,[ambiguous],2025-03-19,Other,mismatch
+T4068,U1784,[ambiguous],2025-04-05,Other,mismatch
+T4069,U1363,[unmatched],2025-07-10,Driver Misbehavior,mismatch
+T4073,U1234,Meena Iyer,2025-07-22,Overcharging,mismatch
+T4078,U1312,[unmatched],2025-02-04,Other,mismatch
+T4080,U1173,Ankit Thakur,2025-03-14,Ride Cancelled,mismatch
+T4082,U1154,Ravi Singh,2025-04-25,Driver Misbehavior,mismatch
+T4084,U1235,[ambiguous],2025-02-23,Overcharging,mismatch
+T4085,U1037,Swati Thakur,2025-05-31,Other,mismatch
+T4088,U1122,Vikram Kumar,2025-07-30,Driver Misbehavior,mismatch
+T4091,U1297,Swati Mishra,2025-02-07,Other,mismatch
+T4093,U1040,[ambiguous],2025-05-21,Driver Misbehavior,mismatch
+T4098,U1104,Vikram Singh,2025-02-06,Payment Issue,mismatch
+T4101,U1604,Deepa Naidu,2025-05-29,Driver Misbehavior,mismatch
+T4106,U1527,[unmatched],2025-01-31,Ride Cancelled,mismatch
+T4110,U1094,[ambiguous],2025-05-01,Driver Misbehavior,mismatch
+T4115,U1290,Neha Yadav,2025-04-25,Other,mismatch
+T4123,U1041,[ambiguous],2025-05-17,Payment Issue,mismatch
+T4124,U1652,[ambiguous],2025-07-04,Overcharging,mismatch
+T4127,U1278,Vikram Mishra,2025-03-04,Other,mismatch
+T4133,U1409,[ambiguous],2025-04-13,Other,mismatch
+T4141,U1673,Deepa Singh,2025-02-11,Overcharging,mismatch
+T4142,U1625,[ambiguous],2025-02-17,Other,mismatch
+T4143,U1421,[ambiguous],2025-05-21,Ride Cancelled,mismatch
+T4149,U1317,[ambiguous],2025-02-11,Driver Misbehavior,mismatch
+T4150,U1316,[unmatched],2025-04-12,Ride Cancelled,mismatch
+T4152,U1232,[ambiguous],2025-02-09,Other,mismatch
+T4169,U1478,[unmatched],2025-02-25,Other,mismatch
+T4174,U1027,[ambiguous],2025-03-16,Driver Misbehavior,mismatch
+T4179,U1205,Arjun Gupta,2025-04-22,Overcharging,mismatch
+T4189,U1739,Arjun Chopra,2025-04-28,Other,mismatch
+T4194,U1389,[ambiguous],2025-03-11,Payment Issue,mismatch
+T4197,U1533,Pooja Pandey,2025-07-04,Other,mismatch
+T4199,U1735,[ambiguous],2025-03-11,Driver Misbehavior,mismatch
+T4203,U1433,[unmatched],2025-05-06,Ride Cancelled,mismatch
+T4219,U1293,Meena Yadav,2025-03-10,Other,mismatch
+T4222,U1179,Neha Joshi,2025-02-07,Other,mismatch
+T4225,U1299,Rajesh Reddy,2025-06-10,Driver Misbehavior,mismatch
+T4227,U1713,[ambiguous],2025-05-27,Driver Misbehavior,mismatch
+T4229,U1076,[unmatched],2025-03-26,Other,mismatch
+T4231,U1187,Neha Joshi,2025-06-27,Driver Misbehavior,mismatch
+T4234,U1477,Meena Pandey,2025-05-23,Overcharging,mismatch

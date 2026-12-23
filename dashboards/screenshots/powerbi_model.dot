@@ -1,0 +1,21 @@
+digraph PowerBI {
+  graph [rankdir=TB, bgcolor="#F7FAFC", pad=0.28, nodesep=0.45, ranksep=0.8, labelloc=t, label="Ride-sharing semantic model\nFilter direction: one-to-many (single direction)", fontname="DejaVu Sans", fontsize=19, fontcolor="#15334A"];
+  node [shape=plain, fontname="DejaVu Sans"];
+  edge [fontname="DejaVu Sans", fontsize=9.5, color="#557681", fontcolor="#304B5C", arrowsize=0.75, penwidth=1.45];
+  Drivers [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="9" BGCOLOR="#FFFFFF"><TR><TD BGCOLOR="#176B70"><FONT COLOR="white"><B>Drivers</B></FONT></TD></TR><TR><TD ALIGN="LEFT">One row per driver<BR/>DriverID · 320 rows</TD></TR></TABLE>>];
+  Calendar [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="9" BGCOLOR="#FFFFFF"><TR><TD BGCOLOR="#176B70"><FONT COLOR="white"><B>Calendar</B></FONT></TD></TR><TR><TD ALIGN="LEFT">One row per date<BR/>Date</TD></TR></TABLE>>];
+  UserKeys [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="9" BGCOLOR="#FFFFFF"><TR><TD BGCOLOR="#176B70"><FONT COLOR="white"><B>UserKeys</B></FONT></TD></TR><TR><TD ALIGN="LEFT">Unique recorded ID<BR/>Master-row quality</TD></TR></TABLE>>];
+  Users [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="9" BGCOLOR="#FFFFFF"><TR><TD BGCOLOR="#A56D28"><FONT COLOR="white"><B>Users</B></FONT></TD></TR><TR><TD ALIGN="LEFT">Raw profile rows<BR/>1,200 rows · duplicate IDs</TD></TR></TABLE>>];
+  Rides [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="11" BGCOLOR="#FFFFFF"><TR><TD BGCOLOR="#15334A"><FONT COLOR="white"><B>Rides</B></FONT></TD></TR><TR><TD ALIGN="LEFT">Central ride fact<BR/>RideID · 5,200 rows<BR/>Completion, fares, ratings</TD></TR></TABLE>>];
+  Payments [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="9" BGCOLOR="#FFFFFF"><TR><TD BGCOLOR="#39647B"><FONT COLOR="white"><B>Payments</B></FONT></TD></TR><TR><TD ALIGN="LEFT">Payment transaction fact<BR/>PaymentID · 2,200 rows</TD></TR></TABLE>>];
+  SupportTickets [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="9" BGCOLOR="#FFFFFF"><TR><TD BGCOLOR="#39647B"><FONT COLOR="white"><B>SupportTickets</B></FONT></TD></TR><TR><TD ALIGN="LEFT">Ticket fact<BR/>TicketID · 240 rows</TD></TR></TABLE>>];
+  {rank=same; Calendar; Drivers; UserKeys}
+  {rank=same; Rides; Users}
+  {rank=same; Payments; SupportTickets}
+  Calendar -> Rides [label="Date → RideDate", taillabel="1", headlabel="*"];
+  Drivers -> Rides [label="DriverID", taillabel="1", headlabel="*"];
+  UserKeys -> Rides [label="UserID", taillabel="1", headlabel="*"];
+  UserKeys -> Users [label="UserID", taillabel="1", headlabel="*"];
+  Rides -> Payments [label="RideID", taillabel="1", headlabel="*"];
+  Rides -> SupportTickets [label="RideID", taillabel="1", headlabel="*"];
+}

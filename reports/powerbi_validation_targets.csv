@@ -1,0 +1,32 @@
+measure,expected
+Ride Count,5200.0
+Completed Rides,4690.0
+Completion Rate,0.9019230769230769
+Cancelled Rides,354.0
+Cancellation Rate,0.06807692307692308
+Completed Fare,92152074.0
+Total Revenue,92383506.85000001
+Average Fare,19678.055
+Average Distance,907.2832500000001
+Average Rating,3.0087115384615384
+Average Fare per km,22.74558327017254
+Average Tip,49.4015
+Average Tip Percentage,0.02973054167619622
+Long Rides,4605.0
+Payment Transactions,2200.0
+Successful Payments,2109.0
+Failed Payments,91.0
+Payment Failure Rate,0.041363636363636366
+Successful Promo Payments,625.0
+Support Tickets,240.0
+Resolved Tickets,183.0
+Unresolved Tickets,57.0
+Unresolved Rate,0.2375
+Average Resolution Days,91.31693989071039
+Mismatched Ticket Users,239.0
+Unique-Master Ride Count,1677.0
+Fare/km Flags,429.0
+Active Drivers Last 30 Days (Sample),248.0
+Repeat IDs Sample Year,564.0
+Active Drivers Last 30 Days (Today; 2026-12-23),0.0
+Repeat IDs Current Year (2026),0.0
